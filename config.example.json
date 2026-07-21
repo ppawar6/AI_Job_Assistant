@@ -1,0 +1,90 @@
+{
+  "candidate": {
+    "name": "Pratiksha Pawar",
+    "target_country": "United States",
+    "remote_only": true,
+    "experience_summary": "4+ years in network QA/testing; MS Software Engineering student",
+    "skills": [
+      "network testing",
+      "networking",
+      "Wireshark",
+      "Spirent",
+      "TCP/IP",
+      "VLAN",
+      "DHCP",
+      "DNS",
+      "Jira",
+      "Agile",
+      "REST API",
+      "customer communication",
+      "troubleshooting",
+      "release validation"
+    ],
+    "target_roles": [
+      "Technical Program Manager",
+      "Technical Project Manager",
+      "Technical Account Manager",
+      "Customer Success Engineer",
+      "Solutions Engineer",
+      "Product Operations",
+      "Product Owner",
+      "Associate Product Manager",
+      "Implementation Consultant",
+      "Release Coordinator"
+    ],
+    "excluded_terms": [
+      "u.s. citizen only",
+      "u.s. citizenship required",
+      "must be a u.s. citizen",
+      "permanent resident required",
+      "lawful permanent resident required",
+      "green card required",
+      "green card holders only",
+      "security clearance required",
+      "active security clearance",
+      "must be eligible for security clearance",
+      "secret clearance",
+      "top secret clearance",
+      "no sponsorship",
+      "unable to sponsor",
+      "will not sponsor",
+      "no current or future sponsorship",
+      "without current or future sponsorship",
+      "must be authorized to work indefinitely",
+      "unrestricted work authorization",
+      "cpt not accepted",
+      "opt not accepted",
+      "cpt/opt not accepted",
+      "student visa candidates not eligible"
+    ],
+    "work_authorization": {
+      "status": "F-1 student",
+      "current_options": [
+        "CPT",
+        "OPT",
+        "STEM OPT"
+      ],
+      "exclude_explicit_requirements": [
+        "U.S. citizenship required",
+        "U.S. citizen only",
+        "permanent resident required",
+        "green card required",
+        "security clearance required",
+        "must be authorized to work indefinitely without sponsorship",
+        "no current or future sponsorship",
+        "CPT/OPT not accepted",
+        "student visa candidates not eligible"
+      ],
+      "unclear_policy": "Flag for manual review; never assume eligibility"
+    }
+  },
+  "greenhouse_boards": [],
+  "lever_sites": [],
+  "email": {
+    "enabled": false,
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender": "",
+    "recipient": ""
+  }
+}
